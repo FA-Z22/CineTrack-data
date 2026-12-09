@@ -3,7 +3,7 @@
     "cine": "Cinemark",
     "sede": "San Pedro Plaza",
     "ciudad": "Neiva",
-    "actualizado": "2026-12-08T19:58:52.625513+00:00",
+    "actualizado": "2026-12-09T23:01:18.618858+00:00",
     "peliculas": [
         {
             "titulo": "BIENVENIDOS A HEXE",
@@ -17,153 +17,12 @@
             "ciudad": "Neiva",
             "confirmadaEnNeiva": true,
             "diasDisponibles": [
-                "2026-12-08",
                 "2026-12-09",
                 "2026-12-10",
-                "2026-12-11"
+                "2026-12-11",
+                "2026-12-12"
             ],
             "funciones": [
-                {
-                    "fecha": "2026-12-08",
-                    "hora": "15:15",
-                    "idioma": [
-                        "DOB"
-                    ],
-                    "formato": [
-                        "2D"
-                    ],
-                    "tipoAsiento": [
-                        "GENERAL",
-                        "DBOX"
-                    ],
-                    "sala": 2,
-                    "puestosDisponibles": 249,
-                    "sessionId": "171641",
-                    "urlCompra": "https://www.cinemark.com.co/compras/bienvenidos-a-hexe/2404/171641"
-                },
-                {
-                    "fecha": "2026-12-08",
-                    "hora": "15:40",
-                    "idioma": [
-                        "DOB"
-                    ],
-                    "formato": [
-                        "2D"
-                    ],
-                    "tipoAsiento": [
-                        "GENERAL"
-                    ],
-                    "sala": 3,
-                    "puestosDisponibles": 237,
-                    "sessionId": "171645",
-                    "urlCompra": "https://www.cinemark.com.co/compras/bienvenidos-a-hexe/2404/171645"
-                },
-                {
-                    "fecha": "2026-12-08",
-                    "hora": "17:45",
-                    "idioma": [
-                        "DOB"
-                    ],
-                    "formato": [
-                        "2D"
-                    ],
-                    "tipoAsiento": [
-                        "GENERAL",
-                        "DBOX"
-                    ],
-                    "sala": 2,
-                    "puestosDisponibles": 251,
-                    "sessionId": "171642",
-                    "urlCompra": "https://www.cinemark.com.co/compras/bienvenidos-a-hexe/2404/171642"
-                },
-                {
-                    "fecha": "2026-12-08",
-                    "hora": "18:30",
-                    "idioma": [
-                        "DOB"
-                    ],
-                    "formato": [
-                        "2D"
-                    ],
-                    "tipoAsiento": [
-                        "GENERAL"
-                    ],
-                    "sala": 3,
-                    "puestosDisponibles": 237,
-                    "sessionId": "171646",
-                    "urlCompra": "https://www.cinemark.com.co/compras/bienvenidos-a-hexe/2404/171646"
-                },
-                {
-                    "fecha": "2026-12-08",
-                    "hora": "20:30",
-                    "idioma": [
-                        "DOB"
-                    ],
-                    "formato": [
-                        "2D"
-                    ],
-                    "tipoAsiento": [
-                        "GENERAL",
-                        "DBOX"
-                    ],
-                    "sala": 2,
-                    "puestosDisponibles": 251,
-                    "sessionId": "171643",
-                    "urlCompra": "https://www.cinemark.com.co/compras/bienvenidos-a-hexe/2404/171643"
-                },
-                {
-                    "fecha": "2026-12-09",
-                    "hora": "14:50",
-                    "idioma": [
-                        "DOB"
-                    ],
-                    "formato": [
-                        "2D"
-                    ],
-                    "tipoAsiento": [
-                        "GENERAL",
-                        "DBOX"
-                    ],
-                    "sala": 2,
-                    "puestosDisponibles": 251,
-                    "sessionId": "171562",
-                    "urlCompra": "https://www.cinemark.com.co/compras/bienvenidos-a-hexe/2404/171562"
-                },
-                {
-                    "fecha": "2026-12-09",
-                    "hora": "15:20",
-                    "idioma": [
-                        "DOB"
-                    ],
-                    "formato": [
-                        "2D"
-                    ],
-                    "tipoAsiento": [
-                        "GENERAL"
-                    ],
-                    "sala": 3,
-                    "puestosDisponibles": 237,
-                    "sessionId": "171565",
-                    "urlCompra": "https://www.cinemark.com.co/compras/bienvenidos-a-hexe/2404/171565"
-                },
-                {
-                    "fecha": "2026-12-09",
-                    "hora": "17:30",
-                    "idioma": [
-                        "DOB"
-                    ],
-                    "formato": [
-                        "2D"
-                    ],
-                    "tipoAsiento": [
-                        "GENERAL",
-                        "DBOX"
-                    ],
-                    "sala": 2,
-                    "puestosDisponibles": 251,
-                    "sessionId": "171563",
-                    "urlCompra": "https://www.cinemark.com.co/compras/bienvenidos-a-hexe/2404/171563"
-                },
                 {
                     "fecha": "2026-12-09",
                     "hora": "18:15",
@@ -177,7 +36,7 @@
                         "GENERAL"
                     ],
                     "sala": 3,
-                    "puestosDisponibles": 233,
+                    "puestosDisponibles": 234,
                     "sessionId": "171566",
                     "urlCompra": "https://www.cinemark.com.co/compras/bienvenidos-a-hexe/2404/171566"
                 },
@@ -408,6 +267,180 @@
                     "puestosDisponibles": 251,
                     "sessionId": "171975",
                     "urlCompra": "https://www.cinemark.com.co/compras/bienvenidos-a-hexe/2404/171975"
+                },
+                {
+                    "fecha": "2026-12-12",
+                    "hora": "11:45",
+                    "idioma": [
+                        "DOB"
+                    ],
+                    "formato": [
+                        "2D"
+                    ],
+                    "tipoAsiento": [
+                        "GENERAL"
+                    ],
+                    "sala": 5,
+                    "puestosDisponibles": 197,
+                    "sessionId": "172175",
+                    "urlCompra": "https://www.cinemark.com.co/compras/bienvenidos-a-hexe/2404/172175"
+                },
+                {
+                    "fecha": "2026-12-12",
+                    "hora": "12:15",
+                    "idioma": [
+                        "DOB"
+                    ],
+                    "formato": [
+                        "2D"
+                    ],
+                    "tipoAsiento": [
+                        "GENERAL",
+                        "DBOX"
+                    ],
+                    "sala": 2,
+                    "puestosDisponibles": 251,
+                    "sessionId": "172163",
+                    "urlCompra": "https://www.cinemark.com.co/compras/bienvenidos-a-hexe/2404/172163"
+                },
+                {
+                    "fecha": "2026-12-12",
+                    "hora": "12:55",
+                    "idioma": [
+                        "DOB"
+                    ],
+                    "formato": [
+                        "2D"
+                    ],
+                    "tipoAsiento": [
+                        "GENERAL"
+                    ],
+                    "sala": 1,
+                    "puestosDisponibles": 185,
+                    "sessionId": "172159",
+                    "urlCompra": "https://www.cinemark.com.co/compras/bienvenidos-a-hexe/2404/172159"
+                },
+                {
+                    "fecha": "2026-12-12",
+                    "hora": "13:25",
+                    "idioma": [
+                        "DOB"
+                    ],
+                    "formato": [
+                        "2D"
+                    ],
+                    "tipoAsiento": [
+                        "GENERAL"
+                    ],
+                    "sala": 3,
+                    "puestosDisponibles": 237,
+                    "sessionId": "172167",
+                    "urlCompra": "https://www.cinemark.com.co/compras/bienvenidos-a-hexe/2404/172167"
+                },
+                {
+                    "fecha": "2026-12-12",
+                    "hora": "15:00",
+                    "idioma": [
+                        "DOB"
+                    ],
+                    "formato": [
+                        "2D"
+                    ],
+                    "tipoAsiento": [
+                        "GENERAL",
+                        "DBOX"
+                    ],
+                    "sala": 2,
+                    "puestosDisponibles": 251,
+                    "sessionId": "172164",
+                    "urlCompra": "https://www.cinemark.com.co/compras/bienvenidos-a-hexe/2404/172164"
+                },
+                {
+                    "fecha": "2026-12-12",
+                    "hora": "15:25",
+                    "idioma": [
+                        "DOB"
+                    ],
+                    "formato": [
+                        "2D"
+                    ],
+                    "tipoAsiento": [
+                        "GENERAL"
+                    ],
+                    "sala": 5,
+                    "puestosDisponibles": 197,
+                    "sessionId": "172176",
+                    "urlCompra": "https://www.cinemark.com.co/compras/bienvenidos-a-hexe/2404/172176"
+                },
+                {
+                    "fecha": "2026-12-12",
+                    "hora": "15:55",
+                    "idioma": [
+                        "DOB"
+                    ],
+                    "formato": [
+                        "2D"
+                    ],
+                    "tipoAsiento": [
+                        "GENERAL"
+                    ],
+                    "sala": 1,
+                    "puestosDisponibles": 185,
+                    "sessionId": "172160",
+                    "urlCompra": "https://www.cinemark.com.co/compras/bienvenidos-a-hexe/2404/172160"
+                },
+                {
+                    "fecha": "2026-12-12",
+                    "hora": "16:25",
+                    "idioma": [
+                        "DOB"
+                    ],
+                    "formato": [
+                        "2D"
+                    ],
+                    "tipoAsiento": [
+                        "GENERAL"
+                    ],
+                    "sala": 3,
+                    "puestosDisponibles": 237,
+                    "sessionId": "172168",
+                    "urlCompra": "https://www.cinemark.com.co/compras/bienvenidos-a-hexe/2404/172168"
+                },
+                {
+                    "fecha": "2026-12-12",
+                    "hora": "17:45",
+                    "idioma": [
+                        "DOB"
+                    ],
+                    "formato": [
+                        "2D"
+                    ],
+                    "tipoAsiento": [
+                        "GENERAL",
+                        "DBOX"
+                    ],
+                    "sala": 2,
+                    "puestosDisponibles": 251,
+                    "sessionId": "172165",
+                    "urlCompra": "https://www.cinemark.com.co/compras/bienvenidos-a-hexe/2404/172165"
+                },
+                {
+                    "fecha": "2026-12-12",
+                    "hora": "20:45",
+                    "idioma": [
+                        "DOB"
+                    ],
+                    "formato": [
+                        "2D"
+                    ],
+                    "tipoAsiento": [
+                        "GENERAL",
+                        "DBOX"
+                    ],
+                    "sala": 2,
+                    "puestosDisponibles": 251,
+                    "sessionId": "172166",
+                    "urlCompra": "https://www.cinemark.com.co/compras/bienvenidos-a-hexe/2404/172166"
                 }
             ]
         },
@@ -423,120 +456,12 @@
             "ciudad": "Neiva",
             "confirmadaEnNeiva": true,
             "diasDisponibles": [
-                "2026-12-08",
                 "2026-12-09",
                 "2026-12-10",
-                "2026-12-11"
+                "2026-12-11",
+                "2026-12-12"
             ],
             "funciones": [
-                {
-                    "fecha": "2026-12-08",
-                    "hora": "16:45",
-                    "idioma": [
-                        "DOB"
-                    ],
-                    "formato": [
-                        "2D"
-                    ],
-                    "tipoAsiento": [
-                        "GENERAL"
-                    ],
-                    "sala": 4,
-                    "puestosDisponibles": 258,
-                    "sessionId": "171649",
-                    "urlCompra": "https://www.cinemark.com.co/compras/juegos-del-hambre-amanecer/2404/171649"
-                },
-                {
-                    "fecha": "2026-12-08",
-                    "hora": "18:05",
-                    "idioma": [
-                        "DOB"
-                    ],
-                    "formato": [
-                        "2D",
-                        "XD"
-                    ],
-                    "tipoAsiento": [
-                        "GENERAL",
-                        "DBOX"
-                    ],
-                    "sala": 6,
-                    "puestosDisponibles": 284,
-                    "sessionId": "171656",
-                    "urlCompra": "https://www.cinemark.com.co/compras/juegos-del-hambre-amanecer/2404/171656"
-                },
-                {
-                    "fecha": "2026-12-08",
-                    "hora": "20:45",
-                    "idioma": [
-                        "DOB"
-                    ],
-                    "formato": [
-                        "2D"
-                    ],
-                    "tipoAsiento": [
-                        "GENERAL"
-                    ],
-                    "sala": 4,
-                    "puestosDisponibles": 258,
-                    "sessionId": "171650",
-                    "urlCompra": "https://www.cinemark.com.co/compras/juegos-del-hambre-amanecer/2404/171650"
-                },
-                {
-                    "fecha": "2026-12-08",
-                    "hora": "21:45",
-                    "idioma": [
-                        "DOB"
-                    ],
-                    "formato": [
-                        "2D",
-                        "XD"
-                    ],
-                    "tipoAsiento": [
-                        "GENERAL",
-                        "DBOX"
-                    ],
-                    "sala": 6,
-                    "puestosDisponibles": 282,
-                    "sessionId": "171657",
-                    "urlCompra": "https://www.cinemark.com.co/compras/juegos-del-hambre-amanecer/2404/171657"
-                },
-                {
-                    "fecha": "2026-12-09",
-                    "hora": "14:30",
-                    "idioma": [
-                        "DOB"
-                    ],
-                    "formato": [
-                        "2D",
-                        "XD"
-                    ],
-                    "tipoAsiento": [
-                        "GENERAL",
-                        "DBOX"
-                    ],
-                    "sala": 6,
-                    "puestosDisponibles": 282,
-                    "sessionId": "171573",
-                    "urlCompra": "https://www.cinemark.com.co/compras/juegos-del-hambre-amanecer/2404/171573"
-                },
-                {
-                    "fecha": "2026-12-09",
-                    "hora": "16:30",
-                    "idioma": [
-                        "DOB"
-                    ],
-                    "formato": [
-                        "2D"
-                    ],
-                    "tipoAsiento": [
-                        "GENERAL"
-                    ],
-                    "sala": 4,
-                    "puestosDisponibles": 260,
-                    "sessionId": "171568",
-                    "urlCompra": "https://www.cinemark.com.co/compras/juegos-del-hambre-amanecer/2404/171568"
-                },
                 {
                     "fecha": "2026-12-09",
                     "hora": "18:00",
@@ -552,7 +477,7 @@
                         "DBOX"
                     ],
                     "sala": 6,
-                    "puestosDisponibles": 282,
+                    "puestosDisponibles": 272,
                     "sessionId": "171574",
                     "urlCompra": "https://www.cinemark.com.co/compras/juegos-del-hambre-amanecer/2404/171574"
                 },
@@ -569,7 +494,7 @@
                         "GENERAL"
                     ],
                     "sala": 4,
-                    "puestosDisponibles": 260,
+                    "puestosDisponibles": 258,
                     "sessionId": "171569",
                     "urlCompra": "https://www.cinemark.com.co/compras/juegos-del-hambre-amanecer/2404/171569"
                 },
@@ -588,7 +513,7 @@
                         "DBOX"
                     ],
                     "sala": 6,
-                    "puestosDisponibles": 282,
+                    "puestosDisponibles": 279,
                     "sessionId": "171575",
                     "urlCompra": "https://www.cinemark.com.co/compras/juegos-del-hambre-amanecer/2404/171575"
                 },
@@ -807,45 +732,29 @@
                     "puestosDisponibles": 282,
                     "sessionId": "171986",
                     "urlCompra": "https://www.cinemark.com.co/compras/juegos-del-hambre-amanecer/2404/171986"
-                }
-            ]
-        },
-        {
-            "titulo": "LA NUEVA FOCKER",
-            "slug": "la-nueva-focker",
-            "movieId": "114033",
-            "estado": "CARTELERA",
-            "duracionMinutos": 105,
-            "clasificacion": "12-A",
-            "cine": "Cinemark",
-            "sede": "San Pedro Plaza",
-            "ciudad": "Neiva",
-            "confirmadaEnNeiva": true,
-            "diasDisponibles": [
-                "2026-12-08",
-                "2026-12-09"
-            ],
-            "funciones": [
-                {
-                    "fecha": "2026-12-08",
-                    "hora": "15:00",
-                    "idioma": [
-                        "DOB"
-                    ],
-                    "formato": [
-                        "2D"
-                    ],
-                    "tipoAsiento": [
-                        "GENERAL"
-                    ],
-                    "sala": 5,
-                    "puestosDisponibles": 191,
-                    "sessionId": "171652",
-                    "urlCompra": "https://www.cinemark.com.co/compras/la-nueva-focker/2404/171652"
                 },
                 {
-                    "fecha": "2026-12-09",
-                    "hora": "14:40",
+                    "fecha": "2026-12-12",
+                    "hora": "11:15",
+                    "idioma": [
+                        "DOB"
+                    ],
+                    "formato": [
+                        "2D",
+                        "XD"
+                    ],
+                    "tipoAsiento": [
+                        "GENERAL",
+                        "DBOX"
+                    ],
+                    "sala": 6,
+                    "puestosDisponibles": 282,
+                    "sessionId": "172179",
+                    "urlCompra": "https://www.cinemark.com.co/compras/juegos-del-hambre-amanecer/2404/172179"
+                },
+                {
+                    "fecha": "2026-12-12",
+                    "hora": "13:40",
                     "idioma": [
                         "DOB"
                     ],
@@ -855,10 +764,101 @@
                     "tipoAsiento": [
                         "GENERAL"
                     ],
-                    "sala": 5,
-                    "puestosDisponibles": 197,
-                    "sessionId": "171570",
-                    "urlCompra": "https://www.cinemark.com.co/compras/la-nueva-focker/2404/171570"
+                    "sala": 4,
+                    "puestosDisponibles": 260,
+                    "sessionId": "172172",
+                    "urlCompra": "https://www.cinemark.com.co/compras/juegos-del-hambre-amanecer/2404/172172"
+                },
+                {
+                    "fecha": "2026-12-12",
+                    "hora": "14:45",
+                    "idioma": [
+                        "DOB"
+                    ],
+                    "formato": [
+                        "2D",
+                        "XD"
+                    ],
+                    "tipoAsiento": [
+                        "GENERAL",
+                        "DBOX"
+                    ],
+                    "sala": 6,
+                    "puestosDisponibles": 282,
+                    "sessionId": "172180",
+                    "urlCompra": "https://www.cinemark.com.co/compras/juegos-del-hambre-amanecer/2404/172180"
+                },
+                {
+                    "fecha": "2026-12-12",
+                    "hora": "17:20",
+                    "idioma": [
+                        "DOB"
+                    ],
+                    "formato": [
+                        "2D"
+                    ],
+                    "tipoAsiento": [
+                        "GENERAL"
+                    ],
+                    "sala": 4,
+                    "puestosDisponibles": 260,
+                    "sessionId": "172173",
+                    "urlCompra": "https://www.cinemark.com.co/compras/juegos-del-hambre-amanecer/2404/172173"
+                },
+                {
+                    "fecha": "2026-12-12",
+                    "hora": "18:15",
+                    "idioma": [
+                        "DOB"
+                    ],
+                    "formato": [
+                        "2D",
+                        "XD"
+                    ],
+                    "tipoAsiento": [
+                        "GENERAL",
+                        "DBOX"
+                    ],
+                    "sala": 6,
+                    "puestosDisponibles": 282,
+                    "sessionId": "172181",
+                    "urlCompra": "https://www.cinemark.com.co/compras/juegos-del-hambre-amanecer/2404/172181"
+                },
+                {
+                    "fecha": "2026-12-12",
+                    "hora": "21:00",
+                    "idioma": [
+                        "DOB"
+                    ],
+                    "formato": [
+                        "2D"
+                    ],
+                    "tipoAsiento": [
+                        "GENERAL"
+                    ],
+                    "sala": 4,
+                    "puestosDisponibles": 260,
+                    "sessionId": "172174",
+                    "urlCompra": "https://www.cinemark.com.co/compras/juegos-del-hambre-amanecer/2404/172174"
+                },
+                {
+                    "fecha": "2026-12-12",
+                    "hora": "22:00",
+                    "idioma": [
+                        "DOB"
+                    ],
+                    "formato": [
+                        "2D",
+                        "XD"
+                    ],
+                    "tipoAsiento": [
+                        "GENERAL",
+                        "DBOX"
+                    ],
+                    "sala": 6,
+                    "puestosDisponibles": 282,
+                    "sessionId": "172182",
+                    "urlCompra": "https://www.cinemark.com.co/compras/juegos-del-hambre-amanecer/2404/172182"
                 }
             ]
         },
@@ -873,8 +873,28 @@
             "sede": "San Pedro Plaza",
             "ciudad": "Neiva",
             "confirmadaEnNeiva": true,
-            "diasDisponibles": [],
-            "funciones": []
+            "diasDisponibles": [
+                "2026-12-12"
+            ],
+            "funciones": [
+                {
+                    "fecha": "2026-12-12",
+                    "hora": "11:00",
+                    "idioma": [
+                        "DOB"
+                    ],
+                    "formato": [
+                        "2D"
+                    ],
+                    "tipoAsiento": [
+                        "GENERAL"
+                    ],
+                    "sala": 4,
+                    "puestosDisponibles": 260,
+                    "sessionId": "172171",
+                    "urlCompra": "https://www.cinemark.com.co/compras/el-gato-con-sombrero/2404/172171"
+                }
+            ]
         },
         {
             "titulo": "AVENGERS: DOOMSDAY",
@@ -938,7 +958,7 @@
                         "GENERAL"
                     ],
                     "sala": 4,
-                    "puestosDisponibles": 146,
+                    "puestosDisponibles": 131,
                     "sessionId": "168067",
                     "urlCompra": "https://www.cinemark.com.co/compras/avengers-doomsday/2404/168067"
                 },
@@ -993,7 +1013,7 @@
                         "DBOX"
                     ],
                     "sala": 6,
-                    "puestosDisponibles": 182,
+                    "puestosDisponibles": 171,
                     "sessionId": "167637",
                     "urlCompra": "https://www.cinemark.com.co/compras/avengers-doomsday/2404/167637"
                 },
@@ -1062,7 +1082,7 @@
                         "GENERAL"
                     ],
                     "sala": 4,
-                    "puestosDisponibles": 230,
+                    "puestosDisponibles": 214,
                     "sessionId": "167642",
                     "urlCompra": "https://www.cinemark.com.co/compras/avengers-doomsday/2404/167642"
                 },
@@ -1082,7 +1102,7 @@
                         "DBOX"
                     ],
                     "sala": 6,
-                    "puestosDisponibles": 149,
+                    "puestosDisponibles": 137,
                     "sessionId": "167638",
                     "urlCompra": "https://www.cinemark.com.co/compras/avengers-doomsday/2404/167638"
                 },
@@ -1188,7 +1208,7 @@
                         "GENERAL"
                     ],
                     "sala": 3,
-                    "puestosDisponibles": 151,
+                    "puestosDisponibles": 143,
                     "sessionId": "167943",
                     "urlCompra": "https://www.cinemark.com.co/compras/avengers-doomsday/2404/167943"
                 },
@@ -1205,7 +1225,7 @@
                         "GENERAL"
                     ],
                     "sala": 5,
-                    "puestosDisponibles": 197,
+                    "puestosDisponibles": 186,
                     "sessionId": "171796",
                     "urlCompra": "https://www.cinemark.com.co/compras/avengers-doomsday/2404/171796"
                 },
@@ -1223,7 +1243,7 @@
                         "GENERAL"
                     ],
                     "sala": 4,
-                    "puestosDisponibles": 116,
+                    "puestosDisponibles": 114,
                     "sessionId": "167644",
                     "urlCompra": "https://www.cinemark.com.co/compras/avengers-doomsday/2404/167644"
                 },
@@ -1243,7 +1263,7 @@
                         "DBOX"
                     ],
                     "sala": 6,
-                    "puestosDisponibles": 102,
+                    "puestosDisponibles": 99,
                     "sessionId": "167640",
                     "urlCompra": "https://www.cinemark.com.co/compras/avengers-doomsday/2404/167640"
                 },
@@ -1298,7 +1318,7 @@
                         "DBOX"
                     ],
                     "sala": 6,
-                    "puestosDisponibles": 250,
+                    "puestosDisponibles": 249,
                     "sessionId": "167524",
                     "urlCompra": "https://www.cinemark.com.co/compras/avengers-doomsday/2404/167524"
                 },
@@ -1353,7 +1373,7 @@
                         "DBOX"
                     ],
                     "sala": 6,
-                    "puestosDisponibles": 241,
+                    "puestosDisponibles": 234,
                     "sessionId": "167525",
                     "urlCompra": "https://www.cinemark.com.co/compras/avengers-doomsday/2404/167525"
                 },
@@ -1388,7 +1408,7 @@
                         "GENERAL"
                     ],
                     "sala": 4,
-                    "puestosDisponibles": 248,
+                    "puestosDisponibles": 245,
                     "sessionId": "167522",
                     "urlCompra": "https://www.cinemark.com.co/compras/avengers-doomsday/2404/167522"
                 },
@@ -1408,7 +1428,7 @@
                         "DBOX"
                     ],
                     "sala": 6,
-                    "puestosDisponibles": 206,
+                    "puestosDisponibles": 195,
                     "sessionId": "167526",
                     "urlCompra": "https://www.cinemark.com.co/compras/avengers-doomsday/2404/167526"
                 },
@@ -1425,7 +1445,7 @@
                         "GENERAL"
                     ],
                     "sala": 3,
-                    "puestosDisponibles": 215,
+                    "puestosDisponibles": 212,
                     "sessionId": "168093",
                     "urlCompra": "https://www.cinemark.com.co/compras/avengers-doomsday/2404/168093"
                 },
@@ -1443,7 +1463,7 @@
                         "GENERAL"
                     ],
                     "sala": 4,
-                    "puestosDisponibles": 256,
+                    "puestosDisponibles": 250,
                     "sessionId": "167523",
                     "urlCompra": "https://www.cinemark.com.co/compras/avengers-doomsday/2404/167523"
                 },
@@ -1463,7 +1483,7 @@
                         "DBOX"
                     ],
                     "sala": 6,
-                    "puestosDisponibles": 219,
+                    "puestosDisponibles": 217,
                     "sessionId": "167527",
                     "urlCompra": "https://www.cinemark.com.co/compras/avengers-doomsday/2404/167527"
                 },
@@ -1573,7 +1593,7 @@
                         "DBOX"
                     ],
                     "sala": 6,
-                    "puestosDisponibles": 253,
+                    "puestosDisponibles": 249,
                     "sessionId": "167517",
                     "urlCompra": "https://www.cinemark.com.co/compras/avengers-doomsday/2404/167517"
                 },
@@ -1628,7 +1648,7 @@
                         "DBOX"
                     ],
                     "sala": 6,
-                    "puestosDisponibles": 232,
+                    "puestosDisponibles": 229,
                     "sessionId": "167518",
                     "urlCompra": "https://www.cinemark.com.co/compras/avengers-doomsday/2404/167518"
                 },
@@ -1793,7 +1813,7 @@
                         "DBOX"
                     ],
                     "sala": 6,
-                    "puestosDisponibles": 225,
+                    "puestosDisponibles": 221,
                     "sessionId": "167533",
                     "urlCompra": "https://www.cinemark.com.co/compras/avengers-doomsday/2404/167533"
                 },
@@ -1828,7 +1848,7 @@
                         "GENERAL"
                     ],
                     "sala": 4,
-                    "puestosDisponibles": 254,
+                    "puestosDisponibles": 252,
                     "sessionId": "167530",
                     "urlCompra": "https://www.cinemark.com.co/compras/avengers-doomsday/2404/167530"
                 },
@@ -2013,7 +2033,7 @@
                         "DBOX"
                     ],
                     "sala": 6,
-                    "puestosDisponibles": 245,
+                    "puestosDisponibles": 243,
                     "sessionId": "167541",
                     "urlCompra": "https://www.cinemark.com.co/compras/avengers-doomsday/2404/167541"
                 },
@@ -2708,7 +2728,7 @@
                         "GENERAL"
                     ],
                     "sala": 4,
-                    "puestosDisponibles": 260,
+                    "puestosDisponibles": 254,
                     "sessionId": "167562",
                     "urlCompra": "https://www.cinemark.com.co/compras/avengers-doomsday/2404/167562"
                 },
@@ -3312,7 +3332,7 @@
                         "GENERAL"
                     ],
                     "sala": 1,
-                    "puestosDisponibles": 161,
+                    "puestosDisponibles": 156,
                     "sessionId": "170002",
                     "urlCompra": "https://www.cinemark.com.co/compras/bts-arirang-jakarta/2404/170002"
                 }
@@ -3324,7 +3344,7 @@
             "movieId": "112803",
             "estado": "PREVENTA",
             "duracionMinutos": 150,
-            "clasificacion": "TBC",
+            "clasificacion": "12-A",
             "cine": "Cinemark",
             "sede": "San Pedro Plaza",
             "ciudad": "Neiva",
@@ -3393,7 +3413,7 @@
                         "DBOX"
                     ],
                     "sala": 2,
-                    "puestosDisponibles": 249,
+                    "puestosDisponibles": 247,
                     "sessionId": "167126",
                     "urlCompra": "https://www.cinemark.com.co/compras/duna-parte-3/2404/167126"
                 },
@@ -3969,7 +3989,7 @@
                         "DBOX"
                     ],
                     "sala": 2,
-                    "puestosDisponibles": 251,
+                    "puestosDisponibles": 247,
                     "sessionId": "169637",
                     "urlCompra": "https://www.cinemark.com.co/compras/duna-parte-3/2404/169637"
                 }
@@ -3981,7 +4001,7 @@
             "movieId": "113512",
             "estado": "PREVENTA",
             "duracionMinutos": 90,
-            "clasificacion": "TBC",
+            "clasificacion": "12-A",
             "cine": "Cinemark",
             "sede": "San Pedro Plaza",
             "ciudad": "Neiva",
@@ -4110,7 +4130,7 @@
                         "GENERAL"
                     ],
                     "sala": 3,
-                    "puestosDisponibles": 237,
+                    "puestosDisponibles": 235,
                     "sessionId": "172145",
                     "urlCompra": "https://www.cinemark.com.co/compras/el-angel-guardian/2404/172145"
                 },
@@ -4213,80 +4233,12 @@
             "ciudad": "Neiva",
             "confirmadaEnNeiva": true,
             "diasDisponibles": [
-                "2026-12-08",
                 "2026-12-09",
                 "2026-12-10",
-                "2026-12-11"
+                "2026-12-11",
+                "2026-12-12"
             ],
             "funciones": [
-                {
-                    "fecha": "2026-12-08",
-                    "hora": "17:30",
-                    "idioma": [
-                        "DOB"
-                    ],
-                    "formato": [
-                        "2D"
-                    ],
-                    "tipoAsiento": [
-                        "GENERAL"
-                    ],
-                    "sala": 5,
-                    "puestosDisponibles": 197,
-                    "sessionId": "171653",
-                    "urlCompra": "https://www.cinemark.com.co/compras/spider-man-nuevo-dia-ex/2404/171653"
-                },
-                {
-                    "fecha": "2026-12-08",
-                    "hora": "21:00",
-                    "idioma": [
-                        "DOB"
-                    ],
-                    "formato": [
-                        "2D"
-                    ],
-                    "tipoAsiento": [
-                        "GENERAL"
-                    ],
-                    "sala": 5,
-                    "puestosDisponibles": 197,
-                    "sessionId": "171654",
-                    "urlCompra": "https://www.cinemark.com.co/compras/spider-man-nuevo-dia-ex/2404/171654"
-                },
-                {
-                    "fecha": "2026-12-08",
-                    "hora": "21:30",
-                    "idioma": [
-                        "DOB"
-                    ],
-                    "formato": [
-                        "2D"
-                    ],
-                    "tipoAsiento": [
-                        "GENERAL"
-                    ],
-                    "sala": 1,
-                    "puestosDisponibles": 185,
-                    "sessionId": "171685",
-                    "urlCompra": "https://www.cinemark.com.co/compras/spider-man-nuevo-dia-ex/2404/171685"
-                },
-                {
-                    "fecha": "2026-12-09",
-                    "hora": "17:15",
-                    "idioma": [
-                        "DOB"
-                    ],
-                    "formato": [
-                        "2D"
-                    ],
-                    "tipoAsiento": [
-                        "GENERAL"
-                    ],
-                    "sala": 5,
-                    "puestosDisponibles": 197,
-                    "sessionId": "171571",
-                    "urlCompra": "https://www.cinemark.com.co/compras/spider-man-nuevo-dia-ex/2404/171571"
-                },
                 {
                     "fecha": "2026-12-09",
                     "hora": "20:45",
@@ -4388,6 +4340,40 @@
                     "puestosDisponibles": 197,
                     "sessionId": "171983",
                     "urlCompra": "https://www.cinemark.com.co/compras/spider-man-nuevo-dia-ex/2404/171983"
+                },
+                {
+                    "fecha": "2026-12-12",
+                    "hora": "18:00",
+                    "idioma": [
+                        "DOB"
+                    ],
+                    "formato": [
+                        "2D"
+                    ],
+                    "tipoAsiento": [
+                        "GENERAL"
+                    ],
+                    "sala": 5,
+                    "puestosDisponibles": 197,
+                    "sessionId": "172177",
+                    "urlCompra": "https://www.cinemark.com.co/compras/spider-man-nuevo-dia-ex/2404/172177"
+                },
+                {
+                    "fecha": "2026-12-12",
+                    "hora": "21:30",
+                    "idioma": [
+                        "DOB"
+                    ],
+                    "formato": [
+                        "2D"
+                    ],
+                    "tipoAsiento": [
+                        "GENERAL"
+                    ],
+                    "sala": 5,
+                    "puestosDisponibles": 197,
+                    "sessionId": "172178",
+                    "urlCompra": "https://www.cinemark.com.co/compras/spider-man-nuevo-dia-ex/2404/172178"
                 }
             ]
         },
@@ -4403,63 +4389,12 @@
             "ciudad": "Neiva",
             "confirmadaEnNeiva": true,
             "diasDisponibles": [
-                "2026-12-08",
                 "2026-12-09",
                 "2026-12-10",
-                "2026-12-11"
+                "2026-12-11",
+                "2026-12-12"
             ],
             "funciones": [
-                {
-                    "fecha": "2026-12-08",
-                    "hora": "15:55",
-                    "idioma": [
-                        "DOB"
-                    ],
-                    "formato": [
-                        "2D"
-                    ],
-                    "tipoAsiento": [
-                        "GENERAL"
-                    ],
-                    "sala": 1,
-                    "puestosDisponibles": 183,
-                    "sessionId": "171637",
-                    "urlCompra": "https://www.cinemark.com.co/compras/noche-sin-paz-2/2404/171637"
-                },
-                {
-                    "fecha": "2026-12-08",
-                    "hora": "18:45",
-                    "idioma": [
-                        "DOB"
-                    ],
-                    "formato": [
-                        "2D"
-                    ],
-                    "tipoAsiento": [
-                        "GENERAL"
-                    ],
-                    "sala": 1,
-                    "puestosDisponibles": 185,
-                    "sessionId": "171638",
-                    "urlCompra": "https://www.cinemark.com.co/compras/noche-sin-paz-2/2404/171638"
-                },
-                {
-                    "fecha": "2026-12-09",
-                    "hora": "15:40",
-                    "idioma": [
-                        "DOB"
-                    ],
-                    "formato": [
-                        "2D"
-                    ],
-                    "tipoAsiento": [
-                        "GENERAL"
-                    ],
-                    "sala": 1,
-                    "puestosDisponibles": 185,
-                    "sessionId": "171559",
-                    "urlCompra": "https://www.cinemark.com.co/compras/noche-sin-paz-2/2404/171559"
-                },
                 {
                     "fecha": "2026-12-09",
                     "hora": "18:30",
@@ -4473,7 +4408,7 @@
                         "GENERAL"
                     ],
                     "sala": 1,
-                    "puestosDisponibles": 185,
+                    "puestosDisponibles": 175,
                     "sessionId": "171560",
                     "urlCompra": "https://www.cinemark.com.co/compras/noche-sin-paz-2/2404/171560"
                 },
@@ -4544,6 +4479,40 @@
                     "puestosDisponibles": 185,
                     "sessionId": "171972",
                     "urlCompra": "https://www.cinemark.com.co/compras/noche-sin-paz-2/2404/171972"
+                },
+                {
+                    "fecha": "2026-12-12",
+                    "hora": "18:30",
+                    "idioma": [
+                        "DOB"
+                    ],
+                    "formato": [
+                        "2D"
+                    ],
+                    "tipoAsiento": [
+                        "GENERAL"
+                    ],
+                    "sala": 1,
+                    "puestosDisponibles": 185,
+                    "sessionId": "172161",
+                    "urlCompra": "https://www.cinemark.com.co/compras/noche-sin-paz-2/2404/172161"
+                },
+                {
+                    "fecha": "2026-12-12",
+                    "hora": "21:15",
+                    "idioma": [
+                        "DOB"
+                    ],
+                    "formato": [
+                        "2D"
+                    ],
+                    "tipoAsiento": [
+                        "GENERAL"
+                    ],
+                    "sala": 1,
+                    "puestosDisponibles": 185,
+                    "sessionId": "172162",
+                    "urlCompra": "https://www.cinemark.com.co/compras/noche-sin-paz-2/2404/172162"
                 }
             ]
         },
@@ -4559,27 +4528,9 @@
             "ciudad": "Neiva",
             "confirmadaEnNeiva": true,
             "diasDisponibles": [
-                "2026-12-08",
                 "2026-12-09"
             ],
             "funciones": [
-                {
-                    "fecha": "2026-12-08",
-                    "hora": "21:15",
-                    "idioma": [
-                        "DOB"
-                    ],
-                    "formato": [
-                        "2D"
-                    ],
-                    "tipoAsiento": [
-                        "GENERAL"
-                    ],
-                    "sala": 3,
-                    "puestosDisponibles": 237,
-                    "sessionId": "171647",
-                    "urlCompra": "https://www.cinemark.com.co/compras/cuento-diabolico/2404/171647"
-                },
                 {
                     "fecha": "2026-12-09",
                     "hora": "21:00",
