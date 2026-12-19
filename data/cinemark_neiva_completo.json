@@ -3,7 +3,7 @@
     "cine": "Cinemark",
     "sede": "San Pedro Plaza",
     "ciudad": "Neiva",
-    "actualizado": "2026-12-18T14:38:15.853870+00:00",
+    "actualizado": "2026-12-19T13:46:53.532997+00:00",
     "peliculas": [
         {
             "titulo": "BIENVENIDOS A HEXE",
@@ -17,29 +17,12 @@
             "ciudad": "Neiva",
             "confirmadaEnNeiva": true,
             "diasDisponibles": [
-                "2026-12-18",
                 "2026-12-19",
                 "2026-12-20",
-                "2026-12-21"
+                "2026-12-21",
+                "2026-12-22"
             ],
             "funciones": [
-                {
-                    "fecha": "2026-12-18",
-                    "hora": "10:20",
-                    "idioma": [
-                        "DOB"
-                    ],
-                    "formato": [
-                        "2D"
-                    ],
-                    "tipoAsiento": [
-                        "GENERAL"
-                    ],
-                    "sala": 1,
-                    "puestosDisponibles": 185,
-                    "sessionId": "172333",
-                    "urlCompra": "https://www.cinemark.com.co/compras/bienvenidos-a-hexe/2404/172333"
-                },
                 {
                     "fecha": "2026-12-19",
                     "hora": "10:20",
@@ -53,7 +36,7 @@
                         "GENERAL"
                     ],
                     "sala": 1,
-                    "puestosDisponibles": 185,
+                    "puestosDisponibles": 181,
                     "sessionId": "172335",
                     "urlCompra": "https://www.cinemark.com.co/compras/bienvenidos-a-hexe/2404/172335"
                 },
@@ -90,6 +73,23 @@
                     "puestosDisponibles": 185,
                     "sessionId": "172339",
                     "urlCompra": "https://www.cinemark.com.co/compras/bienvenidos-a-hexe/2404/172339"
+                },
+                {
+                    "fecha": "2026-12-22",
+                    "hora": "10:20",
+                    "idioma": [
+                        "DOB"
+                    ],
+                    "formato": [
+                        "2D"
+                    ],
+                    "tipoAsiento": [
+                        "GENERAL"
+                    ],
+                    "sala": 1,
+                    "puestosDisponibles": 185,
+                    "sessionId": "172341",
+                    "urlCompra": "https://www.cinemark.com.co/compras/bienvenidos-a-hexe/2404/172341"
                 }
             ]
         },
@@ -119,7 +119,7 @@
                         "GENERAL"
                     ],
                     "sala": 1,
-                    "puestosDisponibles": 120,
+                    "puestosDisponibles": 116,
                     "sessionId": "170002",
                     "urlCompra": "https://www.cinemark.com.co/compras/bts-arirang-jakarta/2404/170002"
                 }
@@ -137,351 +137,12 @@
             "ciudad": "Neiva",
             "confirmadaEnNeiva": true,
             "diasDisponibles": [
-                "2026-12-18",
                 "2026-12-19",
                 "2026-12-20",
-                "2026-12-21"
+                "2026-12-21",
+                "2026-12-22"
             ],
             "funciones": [
-                {
-                    "fecha": "2026-12-18",
-                    "hora": "10:00",
-                    "idioma": [
-                        "DOB"
-                    ],
-                    "formato": [
-                        "2D"
-                    ],
-                    "tipoAsiento": [
-                        "GENERAL"
-                    ],
-                    "sala": 5,
-                    "puestosDisponibles": 197,
-                    "sessionId": "172222",
-                    "urlCompra": "https://www.cinemark.com.co/compras/avengers-doomsday/2404/172222"
-                },
-                {
-                    "fecha": "2026-12-18",
-                    "hora": "10:30",
-                    "idioma": [
-                        "DOB"
-                    ],
-                    "formato": [
-                        "2D",
-                        "IV"
-                    ],
-                    "tipoAsiento": [
-                        "GENERAL"
-                    ],
-                    "sala": 4,
-                    "puestosDisponibles": 255,
-                    "sessionId": "167512",
-                    "urlCompra": "https://www.cinemark.com.co/compras/avengers-doomsday/2404/167512"
-                },
-                {
-                    "fecha": "2026-12-18",
-                    "hora": "11:00",
-                    "idioma": [
-                        "DOB"
-                    ],
-                    "formato": [
-                        "3D",
-                        "XD",
-                        "IV"
-                    ],
-                    "tipoAsiento": [
-                        "GENERAL",
-                        "DBOX"
-                    ],
-                    "sala": 6,
-                    "puestosDisponibles": 226,
-                    "sessionId": "167516",
-                    "urlCompra": "https://www.cinemark.com.co/compras/avengers-doomsday/2404/167516"
-                },
-                {
-                    "fecha": "2026-12-18",
-                    "hora": "11:45",
-                    "idioma": [
-                        "DOB"
-                    ],
-                    "formato": [
-                        "2D"
-                    ],
-                    "tipoAsiento": [
-                        "GENERAL"
-                    ],
-                    "sala": 3,
-                    "puestosDisponibles": 237,
-                    "sessionId": "168103",
-                    "urlCompra": "https://www.cinemark.com.co/compras/avengers-doomsday/2404/168103"
-                },
-                {
-                    "fecha": "2026-12-18",
-                    "hora": "13:00",
-                    "idioma": [
-                        "DOB"
-                    ],
-                    "formato": [
-                        "2D"
-                    ],
-                    "tipoAsiento": [
-                        "GENERAL"
-                    ],
-                    "sala": 1,
-                    "puestosDisponibles": 185,
-                    "sessionId": "172334",
-                    "urlCompra": "https://www.cinemark.com.co/compras/avengers-doomsday/2404/172334"
-                },
-                {
-                    "fecha": "2026-12-18",
-                    "hora": "13:35",
-                    "idioma": [
-                        "DOB"
-                    ],
-                    "formato": [
-                        "2D"
-                    ],
-                    "tipoAsiento": [
-                        "GENERAL"
-                    ],
-                    "sala": 5,
-                    "puestosDisponibles": 191,
-                    "sessionId": "172092",
-                    "urlCompra": "https://www.cinemark.com.co/compras/avengers-doomsday/2404/172092"
-                },
-                {
-                    "fecha": "2026-12-18",
-                    "hora": "14:05",
-                    "idioma": [
-                        "DOB"
-                    ],
-                    "formato": [
-                        "2D",
-                        "IV"
-                    ],
-                    "tipoAsiento": [
-                        "GENERAL"
-                    ],
-                    "sala": 4,
-                    "puestosDisponibles": 247,
-                    "sessionId": "167513",
-                    "urlCompra": "https://www.cinemark.com.co/compras/avengers-doomsday/2404/167513"
-                },
-                {
-                    "fecha": "2026-12-18",
-                    "hora": "14:35",
-                    "idioma": [
-                        "DOB"
-                    ],
-                    "formato": [
-                        "2D",
-                        "XD",
-                        "IV"
-                    ],
-                    "tipoAsiento": [
-                        "GENERAL",
-                        "DBOX"
-                    ],
-                    "sala": 6,
-                    "puestosDisponibles": 197,
-                    "sessionId": "167517",
-                    "urlCompra": "https://www.cinemark.com.co/compras/avengers-doomsday/2404/167517"
-                },
-                {
-                    "fecha": "2026-12-18",
-                    "hora": "15:20",
-                    "idioma": [
-                        "DOB"
-                    ],
-                    "formato": [
-                        "2D"
-                    ],
-                    "tipoAsiento": [
-                        "GENERAL"
-                    ],
-                    "sala": 3,
-                    "puestosDisponibles": 233,
-                    "sessionId": "168104",
-                    "urlCompra": "https://www.cinemark.com.co/compras/avengers-doomsday/2404/168104"
-                },
-                {
-                    "fecha": "2026-12-18",
-                    "hora": "16:50",
-                    "idioma": [
-                        "DOB"
-                    ],
-                    "formato": [
-                        "2D"
-                    ],
-                    "tipoAsiento": [
-                        "GENERAL"
-                    ],
-                    "sala": 1,
-                    "puestosDisponibles": 179,
-                    "sessionId": "172089",
-                    "urlCompra": "https://www.cinemark.com.co/compras/avengers-doomsday/2404/172089"
-                },
-                {
-                    "fecha": "2026-12-18",
-                    "hora": "17:15",
-                    "idioma": [
-                        "DOB"
-                    ],
-                    "formato": [
-                        "2D"
-                    ],
-                    "tipoAsiento": [
-                        "GENERAL"
-                    ],
-                    "sala": 5,
-                    "puestosDisponibles": 195,
-                    "sessionId": "172093",
-                    "urlCompra": "https://www.cinemark.com.co/compras/avengers-doomsday/2404/172093"
-                },
-                {
-                    "fecha": "2026-12-18",
-                    "hora": "17:40",
-                    "idioma": [
-                        "DOB"
-                    ],
-                    "formato": [
-                        "2D",
-                        "IV"
-                    ],
-                    "tipoAsiento": [
-                        "GENERAL"
-                    ],
-                    "sala": 4,
-                    "puestosDisponibles": 230,
-                    "sessionId": "167514",
-                    "urlCompra": "https://www.cinemark.com.co/compras/avengers-doomsday/2404/167514"
-                },
-                {
-                    "fecha": "2026-12-18",
-                    "hora": "18:10",
-                    "idioma": [
-                        "DOB"
-                    ],
-                    "formato": [
-                        "3D",
-                        "XD",
-                        "IV"
-                    ],
-                    "tipoAsiento": [
-                        "GENERAL",
-                        "DBOX"
-                    ],
-                    "sala": 6,
-                    "puestosDisponibles": 199,
-                    "sessionId": "167518",
-                    "urlCompra": "https://www.cinemark.com.co/compras/avengers-doomsday/2404/167518"
-                },
-                {
-                    "fecha": "2026-12-18",
-                    "hora": "18:55",
-                    "idioma": [
-                        "DOB"
-                    ],
-                    "formato": [
-                        "2D"
-                    ],
-                    "tipoAsiento": [
-                        "GENERAL"
-                    ],
-                    "sala": 3,
-                    "puestosDisponibles": 206,
-                    "sessionId": "168105",
-                    "urlCompra": "https://www.cinemark.com.co/compras/avengers-doomsday/2404/168105"
-                },
-                {
-                    "fecha": "2026-12-18",
-                    "hora": "20:15",
-                    "idioma": [
-                        "DOB"
-                    ],
-                    "formato": [
-                        "2D"
-                    ],
-                    "tipoAsiento": [
-                        "GENERAL"
-                    ],
-                    "sala": 1,
-                    "puestosDisponibles": 161,
-                    "sessionId": "172090",
-                    "urlCompra": "https://www.cinemark.com.co/compras/avengers-doomsday/2404/172090"
-                },
-                {
-                    "fecha": "2026-12-18",
-                    "hora": "20:45",
-                    "idioma": [
-                        "DOB"
-                    ],
-                    "formato": [
-                        "2D"
-                    ],
-                    "tipoAsiento": [
-                        "GENERAL"
-                    ],
-                    "sala": 5,
-                    "puestosDisponibles": 187,
-                    "sessionId": "172094",
-                    "urlCompra": "https://www.cinemark.com.co/compras/avengers-doomsday/2404/172094"
-                },
-                {
-                    "fecha": "2026-12-18",
-                    "hora": "21:15",
-                    "idioma": [
-                        "DOB"
-                    ],
-                    "formato": [
-                        "2D",
-                        "IV"
-                    ],
-                    "tipoAsiento": [
-                        "GENERAL"
-                    ],
-                    "sala": 4,
-                    "puestosDisponibles": 230,
-                    "sessionId": "167515",
-                    "urlCompra": "https://www.cinemark.com.co/compras/avengers-doomsday/2404/167515"
-                },
-                {
-                    "fecha": "2026-12-18",
-                    "hora": "21:45",
-                    "idioma": [
-                        "DOB"
-                    ],
-                    "formato": [
-                        "2D",
-                        "XD",
-                        "IV"
-                    ],
-                    "tipoAsiento": [
-                        "GENERAL",
-                        "DBOX"
-                    ],
-                    "sala": 6,
-                    "puestosDisponibles": 202,
-                    "sessionId": "167519",
-                    "urlCompra": "https://www.cinemark.com.co/compras/avengers-doomsday/2404/167519"
-                },
-                {
-                    "fecha": "2026-12-18",
-                    "hora": "22:30",
-                    "idioma": [
-                        "DOB"
-                    ],
-                    "formato": [
-                        "2D"
-                    ],
-                    "tipoAsiento": [
-                        "GENERAL"
-                    ],
-                    "sala": 3,
-                    "puestosDisponibles": 237,
-                    "sessionId": "168106",
-                    "urlCompra": "https://www.cinemark.com.co/compras/avengers-doomsday/2404/168106"
-                },
                 {
                     "fecha": "2026-12-19",
                     "hora": "10:00",
@@ -513,7 +174,7 @@
                         "GENERAL"
                     ],
                     "sala": 4,
-                    "puestosDisponibles": 260,
+                    "puestosDisponibles": 257,
                     "sessionId": "167528",
                     "urlCompra": "https://www.cinemark.com.co/compras/avengers-doomsday/2404/167528"
                 },
@@ -533,7 +194,7 @@
                         "DBOX"
                     ],
                     "sala": 6,
-                    "puestosDisponibles": 223,
+                    "puestosDisponibles": 213,
                     "sessionId": "167532",
                     "urlCompra": "https://www.cinemark.com.co/compras/avengers-doomsday/2404/167532"
                 },
@@ -567,7 +228,7 @@
                         "GENERAL"
                     ],
                     "sala": 1,
-                    "puestosDisponibles": 184,
+                    "puestosDisponibles": 179,
                     "sessionId": "172336",
                     "urlCompra": "https://www.cinemark.com.co/compras/avengers-doomsday/2404/172336"
                 },
@@ -584,7 +245,7 @@
                         "GENERAL"
                     ],
                     "sala": 5,
-                    "puestosDisponibles": 195,
+                    "puestosDisponibles": 193,
                     "sessionId": "172100",
                     "urlCompra": "https://www.cinemark.com.co/compras/avengers-doomsday/2404/172100"
                 },
@@ -602,7 +263,7 @@
                         "GENERAL"
                     ],
                     "sala": 4,
-                    "puestosDisponibles": 238,
+                    "puestosDisponibles": 231,
                     "sessionId": "167529",
                     "urlCompra": "https://www.cinemark.com.co/compras/avengers-doomsday/2404/167529"
                 },
@@ -622,7 +283,7 @@
                         "DBOX"
                     ],
                     "sala": 6,
-                    "puestosDisponibles": 177,
+                    "puestosDisponibles": 166,
                     "sessionId": "167533",
                     "urlCompra": "https://www.cinemark.com.co/compras/avengers-doomsday/2404/167533"
                 },
@@ -711,7 +372,7 @@
                         "DBOX"
                     ],
                     "sala": 6,
-                    "puestosDisponibles": 180,
+                    "puestosDisponibles": 157,
                     "sessionId": "167534",
                     "urlCompra": "https://www.cinemark.com.co/compras/avengers-doomsday/2404/167534"
                 },
@@ -728,7 +389,7 @@
                         "GENERAL"
                     ],
                     "sala": 3,
-                    "puestosDisponibles": 208,
+                    "puestosDisponibles": 201,
                     "sessionId": "168109",
                     "urlCompra": "https://www.cinemark.com.co/compras/avengers-doomsday/2404/168109"
                 },
@@ -745,7 +406,7 @@
                         "GENERAL"
                     ],
                     "sala": 1,
-                    "puestosDisponibles": 181,
+                    "puestosDisponibles": 172,
                     "sessionId": "172098",
                     "urlCompra": "https://www.cinemark.com.co/compras/avengers-doomsday/2404/172098"
                 },
@@ -762,7 +423,7 @@
                         "GENERAL"
                     ],
                     "sala": 5,
-                    "puestosDisponibles": 197,
+                    "puestosDisponibles": 195,
                     "sessionId": "172102",
                     "urlCompra": "https://www.cinemark.com.co/compras/avengers-doomsday/2404/172102"
                 },
@@ -780,7 +441,7 @@
                         "GENERAL"
                     ],
                     "sala": 4,
-                    "puestosDisponibles": 244,
+                    "puestosDisponibles": 238,
                     "sessionId": "167531",
                     "urlCompra": "https://www.cinemark.com.co/compras/avengers-doomsday/2404/167531"
                 },
@@ -800,7 +461,7 @@
                         "DBOX"
                     ],
                     "sala": 6,
-                    "puestosDisponibles": 238,
+                    "puestosDisponibles": 231,
                     "sessionId": "167535",
                     "urlCompra": "https://www.cinemark.com.co/compras/avengers-doomsday/2404/167535"
                 },
@@ -872,7 +533,7 @@
                         "DBOX"
                     ],
                     "sala": 6,
-                    "puestosDisponibles": 223,
+                    "puestosDisponibles": 213,
                     "sessionId": "167540",
                     "urlCompra": "https://www.cinemark.com.co/compras/avengers-doomsday/2404/167540"
                 },
@@ -941,7 +602,7 @@
                         "GENERAL"
                     ],
                     "sala": 4,
-                    "puestosDisponibles": 225,
+                    "puestosDisponibles": 221,
                     "sessionId": "167537",
                     "urlCompra": "https://www.cinemark.com.co/compras/avengers-doomsday/2404/167537"
                 },
@@ -961,7 +622,7 @@
                         "DBOX"
                     ],
                     "sala": 6,
-                    "puestosDisponibles": 217,
+                    "puestosDisponibles": 200,
                     "sessionId": "167541",
                     "urlCompra": "https://www.cinemark.com.co/compras/avengers-doomsday/2404/167541"
                 },
@@ -978,7 +639,7 @@
                         "GENERAL"
                     ],
                     "sala": 3,
-                    "puestosDisponibles": 237,
+                    "puestosDisponibles": 235,
                     "sessionId": "168112",
                     "urlCompra": "https://www.cinemark.com.co/compras/avengers-doomsday/2404/168112"
                 },
@@ -995,7 +656,7 @@
                         "GENERAL"
                     ],
                     "sala": 1,
-                    "puestosDisponibles": 176,
+                    "puestosDisponibles": 162,
                     "sessionId": "172105",
                     "urlCompra": "https://www.cinemark.com.co/compras/avengers-doomsday/2404/172105"
                 },
@@ -1030,7 +691,7 @@
                         "GENERAL"
                     ],
                     "sala": 4,
-                    "puestosDisponibles": 251,
+                    "puestosDisponibles": 249,
                     "sessionId": "167538",
                     "urlCompra": "https://www.cinemark.com.co/compras/avengers-doomsday/2404/167538"
                 },
@@ -1050,7 +711,7 @@
                         "DBOX"
                     ],
                     "sala": 6,
-                    "puestosDisponibles": 207,
+                    "puestosDisponibles": 201,
                     "sessionId": "167542",
                     "urlCompra": "https://www.cinemark.com.co/compras/avengers-doomsday/2404/167542"
                 },
@@ -1067,7 +728,7 @@
                         "GENERAL"
                     ],
                     "sala": 3,
-                    "puestosDisponibles": 231,
+                    "puestosDisponibles": 227,
                     "sessionId": "168113",
                     "urlCompra": "https://www.cinemark.com.co/compras/avengers-doomsday/2404/168113"
                 },
@@ -1119,7 +780,7 @@
                         "GENERAL"
                     ],
                     "sala": 4,
-                    "puestosDisponibles": 258,
+                    "puestosDisponibles": 256,
                     "sessionId": "167539",
                     "urlCompra": "https://www.cinemark.com.co/compras/avengers-doomsday/2404/167539"
                 },
@@ -1139,7 +800,7 @@
                         "DBOX"
                     ],
                     "sala": 6,
-                    "puestosDisponibles": 270,
+                    "puestosDisponibles": 264,
                     "sessionId": "167543",
                     "urlCompra": "https://www.cinemark.com.co/compras/avengers-doomsday/2404/167543"
                 },
@@ -1351,7 +1012,7 @@
                         "GENERAL"
                     ],
                     "sala": 5,
-                    "puestosDisponibles": 197,
+                    "puestosDisponibles": 185,
                     "sessionId": "172117",
                     "urlCompra": "https://www.cinemark.com.co/compras/avengers-doomsday/2404/172117"
                 },
@@ -1478,7 +1139,7 @@
                         "DBOX"
                     ],
                     "sala": 6,
-                    "puestosDisponibles": 282,
+                    "puestosDisponibles": 279,
                     "sessionId": "167551",
                     "urlCompra": "https://www.cinemark.com.co/compras/avengers-doomsday/2404/167551"
                 },
@@ -1498,6 +1159,345 @@
                     "puestosDisponibles": 237,
                     "sessionId": "168118",
                     "urlCompra": "https://www.cinemark.com.co/compras/avengers-doomsday/2404/168118"
+                },
+                {
+                    "fecha": "2026-12-22",
+                    "hora": "10:00",
+                    "idioma": [
+                        "DOB"
+                    ],
+                    "formato": [
+                        "2D"
+                    ],
+                    "tipoAsiento": [
+                        "GENERAL"
+                    ],
+                    "sala": 5,
+                    "puestosDisponibles": 197,
+                    "sessionId": "172226",
+                    "urlCompra": "https://www.cinemark.com.co/compras/avengers-doomsday/2404/172226"
+                },
+                {
+                    "fecha": "2026-12-22",
+                    "hora": "10:30",
+                    "idioma": [
+                        "DOB"
+                    ],
+                    "formato": [
+                        "2D",
+                        "IV"
+                    ],
+                    "tipoAsiento": [
+                        "GENERAL"
+                    ],
+                    "sala": 4,
+                    "puestosDisponibles": 260,
+                    "sessionId": "167552",
+                    "urlCompra": "https://www.cinemark.com.co/compras/avengers-doomsday/2404/167552"
+                },
+                {
+                    "fecha": "2026-12-22",
+                    "hora": "11:00",
+                    "idioma": [
+                        "DOB"
+                    ],
+                    "formato": [
+                        "3D",
+                        "XD",
+                        "IV"
+                    ],
+                    "tipoAsiento": [
+                        "GENERAL",
+                        "DBOX"
+                    ],
+                    "sala": 6,
+                    "puestosDisponibles": 278,
+                    "sessionId": "167556",
+                    "urlCompra": "https://www.cinemark.com.co/compras/avengers-doomsday/2404/167556"
+                },
+                {
+                    "fecha": "2026-12-22",
+                    "hora": "11:45",
+                    "idioma": [
+                        "DOB"
+                    ],
+                    "formato": [
+                        "2D"
+                    ],
+                    "tipoAsiento": [
+                        "GENERAL"
+                    ],
+                    "sala": 3,
+                    "puestosDisponibles": 237,
+                    "sessionId": "168119",
+                    "urlCompra": "https://www.cinemark.com.co/compras/avengers-doomsday/2404/168119"
+                },
+                {
+                    "fecha": "2026-12-22",
+                    "hora": "13:00",
+                    "idioma": [
+                        "DOB"
+                    ],
+                    "formato": [
+                        "2D"
+                    ],
+                    "tipoAsiento": [
+                        "GENERAL"
+                    ],
+                    "sala": 1,
+                    "puestosDisponibles": 185,
+                    "sessionId": "172342",
+                    "urlCompra": "https://www.cinemark.com.co/compras/avengers-doomsday/2404/172342"
+                },
+                {
+                    "fecha": "2026-12-22",
+                    "hora": "13:35",
+                    "idioma": [
+                        "DOB"
+                    ],
+                    "formato": [
+                        "2D"
+                    ],
+                    "tipoAsiento": [
+                        "GENERAL"
+                    ],
+                    "sala": 5,
+                    "puestosDisponibles": 197,
+                    "sessionId": "172124",
+                    "urlCompra": "https://www.cinemark.com.co/compras/avengers-doomsday/2404/172124"
+                },
+                {
+                    "fecha": "2026-12-22",
+                    "hora": "14:05",
+                    "idioma": [
+                        "DOB"
+                    ],
+                    "formato": [
+                        "2D",
+                        "IV"
+                    ],
+                    "tipoAsiento": [
+                        "GENERAL"
+                    ],
+                    "sala": 4,
+                    "puestosDisponibles": 260,
+                    "sessionId": "167553",
+                    "urlCompra": "https://www.cinemark.com.co/compras/avengers-doomsday/2404/167553"
+                },
+                {
+                    "fecha": "2026-12-22",
+                    "hora": "14:35",
+                    "idioma": [
+                        "DOB"
+                    ],
+                    "formato": [
+                        "2D",
+                        "XD",
+                        "IV"
+                    ],
+                    "tipoAsiento": [
+                        "GENERAL",
+                        "DBOX"
+                    ],
+                    "sala": 6,
+                    "puestosDisponibles": 278,
+                    "sessionId": "167557",
+                    "urlCompra": "https://www.cinemark.com.co/compras/avengers-doomsday/2404/167557"
+                },
+                {
+                    "fecha": "2026-12-22",
+                    "hora": "15:20",
+                    "idioma": [
+                        "DOB"
+                    ],
+                    "formato": [
+                        "2D"
+                    ],
+                    "tipoAsiento": [
+                        "GENERAL"
+                    ],
+                    "sala": 3,
+                    "puestosDisponibles": 237,
+                    "sessionId": "168120",
+                    "urlCompra": "https://www.cinemark.com.co/compras/avengers-doomsday/2404/168120"
+                },
+                {
+                    "fecha": "2026-12-22",
+                    "hora": "16:50",
+                    "idioma": [
+                        "DOB"
+                    ],
+                    "formato": [
+                        "2D"
+                    ],
+                    "tipoAsiento": [
+                        "GENERAL"
+                    ],
+                    "sala": 1,
+                    "puestosDisponibles": 185,
+                    "sessionId": "172121",
+                    "urlCompra": "https://www.cinemark.com.co/compras/avengers-doomsday/2404/172121"
+                },
+                {
+                    "fecha": "2026-12-22",
+                    "hora": "17:15",
+                    "idioma": [
+                        "DOB"
+                    ],
+                    "formato": [
+                        "2D"
+                    ],
+                    "tipoAsiento": [
+                        "GENERAL"
+                    ],
+                    "sala": 5,
+                    "puestosDisponibles": 197,
+                    "sessionId": "172125",
+                    "urlCompra": "https://www.cinemark.com.co/compras/avengers-doomsday/2404/172125"
+                },
+                {
+                    "fecha": "2026-12-22",
+                    "hora": "17:40",
+                    "idioma": [
+                        "DOB"
+                    ],
+                    "formato": [
+                        "2D",
+                        "IV"
+                    ],
+                    "tipoAsiento": [
+                        "GENERAL"
+                    ],
+                    "sala": 4,
+                    "puestosDisponibles": 256,
+                    "sessionId": "167554",
+                    "urlCompra": "https://www.cinemark.com.co/compras/avengers-doomsday/2404/167554"
+                },
+                {
+                    "fecha": "2026-12-22",
+                    "hora": "18:10",
+                    "idioma": [
+                        "DOB"
+                    ],
+                    "formato": [
+                        "3D",
+                        "XD",
+                        "IV"
+                    ],
+                    "tipoAsiento": [
+                        "GENERAL",
+                        "DBOX"
+                    ],
+                    "sala": 6,
+                    "puestosDisponibles": 260,
+                    "sessionId": "167558",
+                    "urlCompra": "https://www.cinemark.com.co/compras/avengers-doomsday/2404/167558"
+                },
+                {
+                    "fecha": "2026-12-22",
+                    "hora": "18:55",
+                    "idioma": [
+                        "DOB"
+                    ],
+                    "formato": [
+                        "2D"
+                    ],
+                    "tipoAsiento": [
+                        "GENERAL"
+                    ],
+                    "sala": 3,
+                    "puestosDisponibles": 237,
+                    "sessionId": "168121",
+                    "urlCompra": "https://www.cinemark.com.co/compras/avengers-doomsday/2404/168121"
+                },
+                {
+                    "fecha": "2026-12-22",
+                    "hora": "20:15",
+                    "idioma": [
+                        "DOB"
+                    ],
+                    "formato": [
+                        "2D"
+                    ],
+                    "tipoAsiento": [
+                        "GENERAL"
+                    ],
+                    "sala": 1,
+                    "puestosDisponibles": 182,
+                    "sessionId": "172122",
+                    "urlCompra": "https://www.cinemark.com.co/compras/avengers-doomsday/2404/172122"
+                },
+                {
+                    "fecha": "2026-12-22",
+                    "hora": "20:45",
+                    "idioma": [
+                        "DOB"
+                    ],
+                    "formato": [
+                        "2D"
+                    ],
+                    "tipoAsiento": [
+                        "GENERAL"
+                    ],
+                    "sala": 5,
+                    "puestosDisponibles": 197,
+                    "sessionId": "172126",
+                    "urlCompra": "https://www.cinemark.com.co/compras/avengers-doomsday/2404/172126"
+                },
+                {
+                    "fecha": "2026-12-22",
+                    "hora": "21:15",
+                    "idioma": [
+                        "DOB"
+                    ],
+                    "formato": [
+                        "2D",
+                        "IV"
+                    ],
+                    "tipoAsiento": [
+                        "GENERAL"
+                    ],
+                    "sala": 4,
+                    "puestosDisponibles": 260,
+                    "sessionId": "167555",
+                    "urlCompra": "https://www.cinemark.com.co/compras/avengers-doomsday/2404/167555"
+                },
+                {
+                    "fecha": "2026-12-22",
+                    "hora": "21:45",
+                    "idioma": [
+                        "DOB"
+                    ],
+                    "formato": [
+                        "2D",
+                        "XD",
+                        "IV"
+                    ],
+                    "tipoAsiento": [
+                        "GENERAL",
+                        "DBOX"
+                    ],
+                    "sala": 6,
+                    "puestosDisponibles": 278,
+                    "sessionId": "167559",
+                    "urlCompra": "https://www.cinemark.com.co/compras/avengers-doomsday/2404/167559"
+                },
+                {
+                    "fecha": "2026-12-22",
+                    "hora": "22:30",
+                    "idioma": [
+                        "DOB"
+                    ],
+                    "formato": [
+                        "2D"
+                    ],
+                    "tipoAsiento": [
+                        "GENERAL"
+                    ],
+                    "sala": 3,
+                    "puestosDisponibles": 237,
+                    "sessionId": "168122",
+                    "urlCompra": "https://www.cinemark.com.co/compras/avengers-doomsday/2404/168122"
                 }
             ]
         },
@@ -1513,84 +1513,12 @@
             "ciudad": "Neiva",
             "confirmadaEnNeiva": true,
             "diasDisponibles": [
-                "2026-12-18",
                 "2026-12-19",
                 "2026-12-20",
-                "2026-12-21"
+                "2026-12-21",
+                "2026-12-22"
             ],
             "funciones": [
-                {
-                    "fecha": "2026-12-18",
-                    "hora": "10:50",
-                    "idioma": [
-                        "DOB"
-                    ],
-                    "formato": [
-                        "2D"
-                    ],
-                    "tipoAsiento": [
-                        "GENERAL",
-                        "DBOX"
-                    ],
-                    "sala": 2,
-                    "puestosDisponibles": 249,
-                    "sessionId": "169610",
-                    "urlCompra": "https://www.cinemark.com.co/compras/duna-parte-3/2404/169610"
-                },
-                {
-                    "fecha": "2026-12-18",
-                    "hora": "14:20",
-                    "idioma": [
-                        "DOB"
-                    ],
-                    "formato": [
-                        "2D"
-                    ],
-                    "tipoAsiento": [
-                        "GENERAL",
-                        "DBOX"
-                    ],
-                    "sala": 2,
-                    "puestosDisponibles": 251,
-                    "sessionId": "169611",
-                    "urlCompra": "https://www.cinemark.com.co/compras/duna-parte-3/2404/169611"
-                },
-                {
-                    "fecha": "2026-12-18",
-                    "hora": "17:55",
-                    "idioma": [
-                        "DOB"
-                    ],
-                    "formato": [
-                        "2D"
-                    ],
-                    "tipoAsiento": [
-                        "GENERAL",
-                        "DBOX"
-                    ],
-                    "sala": 2,
-                    "puestosDisponibles": 238,
-                    "sessionId": "169612",
-                    "urlCompra": "https://www.cinemark.com.co/compras/duna-parte-3/2404/169612"
-                },
-                {
-                    "fecha": "2026-12-18",
-                    "hora": "21:30",
-                    "idioma": [
-                        "DOB"
-                    ],
-                    "formato": [
-                        "2D"
-                    ],
-                    "tipoAsiento": [
-                        "GENERAL",
-                        "DBOX"
-                    ],
-                    "sala": 2,
-                    "puestosDisponibles": 249,
-                    "sessionId": "169613",
-                    "urlCompra": "https://www.cinemark.com.co/compras/duna-parte-3/2404/169613"
-                },
                 {
                     "fecha": "2026-12-19",
                     "hora": "10:50",
@@ -1623,7 +1551,7 @@
                         "DBOX"
                     ],
                     "sala": 2,
-                    "puestosDisponibles": 244,
+                    "puestosDisponibles": 236,
                     "sessionId": "169619",
                     "urlCompra": "https://www.cinemark.com.co/compras/duna-parte-3/2404/169619"
                 },
@@ -1641,7 +1569,7 @@
                         "DBOX"
                     ],
                     "sala": 2,
-                    "puestosDisponibles": 251,
+                    "puestosDisponibles": 249,
                     "sessionId": "169620",
                     "urlCompra": "https://www.cinemark.com.co/compras/duna-parte-3/2404/169620"
                 },
@@ -1806,6 +1734,78 @@
                     "puestosDisponibles": 251,
                     "sessionId": "169629",
                     "urlCompra": "https://www.cinemark.com.co/compras/duna-parte-3/2404/169629"
+                },
+                {
+                    "fecha": "2026-12-22",
+                    "hora": "10:50",
+                    "idioma": [
+                        "DOB"
+                    ],
+                    "formato": [
+                        "2D"
+                    ],
+                    "tipoAsiento": [
+                        "GENERAL",
+                        "DBOX"
+                    ],
+                    "sala": 2,
+                    "puestosDisponibles": 251,
+                    "sessionId": "169630",
+                    "urlCompra": "https://www.cinemark.com.co/compras/duna-parte-3/2404/169630"
+                },
+                {
+                    "fecha": "2026-12-22",
+                    "hora": "14:20",
+                    "idioma": [
+                        "DOB"
+                    ],
+                    "formato": [
+                        "2D"
+                    ],
+                    "tipoAsiento": [
+                        "GENERAL",
+                        "DBOX"
+                    ],
+                    "sala": 2,
+                    "puestosDisponibles": 251,
+                    "sessionId": "169631",
+                    "urlCompra": "https://www.cinemark.com.co/compras/duna-parte-3/2404/169631"
+                },
+                {
+                    "fecha": "2026-12-22",
+                    "hora": "17:55",
+                    "idioma": [
+                        "DOB"
+                    ],
+                    "formato": [
+                        "2D"
+                    ],
+                    "tipoAsiento": [
+                        "GENERAL",
+                        "DBOX"
+                    ],
+                    "sala": 2,
+                    "puestosDisponibles": 251,
+                    "sessionId": "169632",
+                    "urlCompra": "https://www.cinemark.com.co/compras/duna-parte-3/2404/169632"
+                },
+                {
+                    "fecha": "2026-12-22",
+                    "hora": "21:30",
+                    "idioma": [
+                        "DOB"
+                    ],
+                    "formato": [
+                        "2D"
+                    ],
+                    "tipoAsiento": [
+                        "GENERAL",
+                        "DBOX"
+                    ],
+                    "sala": 2,
+                    "puestosDisponibles": 251,
+                    "sessionId": "169633",
+                    "urlCompra": "https://www.cinemark.com.co/compras/duna-parte-3/2404/169633"
                 }
             ]
         }
